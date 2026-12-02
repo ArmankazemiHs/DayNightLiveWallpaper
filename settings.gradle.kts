@@ -1,4 +1,3 @@
-
 pluginManagement {
     repositories {
         google()
@@ -17,4 +16,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "DayNightLiveWallpaper"
 include(":app")
-
